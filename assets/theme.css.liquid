@@ -1,0 +1,112 @@
+:root {
+  --color-primary: {{ settings.color_primary | default: '#ff0000' }};
+  --color-background: {{ settings.color_background | default: '#000000' }};
+  --color-text: {{ settings.color_text | default: '#ffffff' }};
+  --font-family-base: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-family-base);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #cc0000;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 0;
+  font-weight: 600;
+}
+
+/* Header Styles */
+.site-header {
+  background-color: #111;
+  padding: 20px 0;
+  border-bottom: 2px solid var(--color-primary);
+}
+
+.site-header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.site-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+}
+
+.site-nav__item {
+  margin-left: 20px;
+}
+
+.site-nav__link {
+  color: var(--color-text);
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.site-nav__link:hover {
+  color: var(--color-primary);
+}
+
+/* Hero Section */
+.hero-section {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #1a1a1a;
+  border-bottom: 1px solid #333;
+}
+
+.hero-title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: var(--color-primary);
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: var(--color-background);
+  padding: 12px 30px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #cc0000;
+  color: var(--color-background);
+}
+
+/* Footer Styles */
+.site-footer {
+  background-color: #111;
+  padding: 40px 0;
+  text-align: center;
+  border-top: 2px solid var(--color-primary);
+  margin-top: 60px;
+}

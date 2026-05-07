@@ -1,0 +1,18 @@
+{
+  "name": "Home page",
+  "wrapper": "main",
+  "sections": {
+    "hero_banner": {
+      "type": "hero",
+      "settings": {
+        "title": "Aplicații Software Premium",
+        "subtitle": "Descoperă cele mai bune aplicații cu livrare instantanee.",
+        "button_text": "Cumpără Acum",
+        "button_link": "shopify://collections/all"
+      }
+    }
+  },
+  "order": [
+    "hero_banner"
+  ]
+}
